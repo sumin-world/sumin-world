@@ -139,7 +139,6 @@ fn main() {
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [microsoft/redfish-dev-server](https://github.com/microsoft/redfish-dev-server)<br>
-2. ⭐ Starred [open-rmf/rmf_ros2](https://github.com/open-rmf/rmf_ros2)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
