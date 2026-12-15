@@ -138,7 +138,9 @@ fn main() {
 ### 🔥 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [microsoft/redfish-dev-server](https://github.com/microsoft/redfish-dev-server)<br>
+1. ⭐ Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)<br>
+2. ⭐ Starred [sumin-world/amore-project](https://github.com/sumin-world/amore-project)<br>
+3. ⭐ Starred [microsoft/redfish-dev-server](https://github.com/microsoft/redfish-dev-server)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
